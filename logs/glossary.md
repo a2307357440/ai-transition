@@ -1,0 +1,9 @@
+英文	         中文
+print	         打印
+arithmetic	     算术
+comment	         注释
+variable	     变量
+assign	         赋值
+override	     覆盖
+NameError	     变量名未定义错误
+output	         输出
