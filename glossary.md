@@ -14,3 +14,12 @@ docstring	            文档字符串
 default argument	    默认参数
 None	                空值/无返回值
 higher-order function	高阶函数
+boolean	                布尔值
+True / False	        真 / 假
+comparison	            比较
+equal / not equal	    等于 / 不等于
+and / or / not         	且 / 或 / 非
+conditional	            条件判断
+if / elif / else	    如果 / 否则如果 / 否则
+bool()	                转布尔值
+truthy / falsey	        真值 / 假值
