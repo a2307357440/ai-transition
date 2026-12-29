@@ -23,3 +23,16 @@ conditional	            条件判断
 if / elif / else	    如果 / 否则如果 / 否则
 bool()	                转布尔值
 truthy / falsey	        真值 / 假值
+list	                列表
+tuple	                元组
+element	                元素
+index                	索引
+slice	                切片
+mutable / immutable	    可变 / 不可变
+append	                追加
+pop	                    弹出/删除
+in	                    在……里
+len / sorted / sum	    长度 / 排序 / 求和
+method / attribute	    方法 / 属性
+numerator / denominator	分子 / 分母
+swap	                交换
