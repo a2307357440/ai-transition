@@ -36,3 +36,16 @@ len / sorted / sum	    长度 / 排序 / 求和
 method / attribute	    方法 / 属性
 numerator / denominator	分子 / 分母
 swap	                交换
+loop	                循环
+for ... in	            遍历
+while	                当……时
+range()	                数字范围
+iterate / iteration	    迭代
+iterable	            可迭代对象
+list comprehension	    列表推导式
+filter	                过滤
+transform	            变换
+append	                追加
+sum / len / min / max	求和 / 长度 / 最小 / 最大
+readability	            可读性
+explicit / implicit    	显式 / 隐式
