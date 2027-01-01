@@ -49,3 +49,35 @@ append	                追加
 sum / len / min / max	求和 / 长度 / 最小 / 最大
 readability	            可读性
 explicit / implicit    	显式 / 隐式
+string	                字符串
+syntax	                语法
+escape / backslash   	转义 / 反斜杠
+newline             	换行
+triple quote        	三引号
+immutable           	不可变的
+substring           	子字符串
+split / join         	拆分 / 连接
+separator             	分隔符
+concatenate         	拼接
+placeholder         	占位符
+format              	格式化
+dictionary           	字典
+key / value         	键 / 值
+mapping             	映射
+item                	键值对
+initial             	首字母
+rjust               	右对齐
+import	                导入
+module / submodule  	模块 / 子模块
+standard library     	标准库
+alias / as          	别名 / 作为
+namespace           	命名空间
+dot syntax          	点语法
+overwrite / shadow     	覆盖 / 遮蔽
+type / dir / help      	类型 / 目录 / 帮助
+array / ndarray     	数组 / 多维数组
+mean / tolist / ravel  	均值 / 转列表 / 展平
+operator overloading	运算符重载
+element-wise        	逐元素
+dunder / double underscores	双下划线方法
+contains            	包含判断的魔法方法
