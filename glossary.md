@@ -81,3 +81,18 @@ operator overloading	运算符重载
 element-wise        	逐元素
 dunder / double underscores	双下划线方法
 contains            	包含判断的魔法方法
+DataFrame           	数据框/表格
+Series              	序列/一列
+read_csv            	读取 CSV
+to_csv              	保存为 CSV
+head                	前几行
+shape               	形状（行数, 列数）
+columns             	列名
+index_col           	索引列
+iloc                	按位置索引
+loc                 	按标签索引
+boolean indexing      	布尔索引
+isin                	是否在列表中
+isnull / notnull    	是否为空 / 非空
+set_index           	设置索引
+assign              	赋值
